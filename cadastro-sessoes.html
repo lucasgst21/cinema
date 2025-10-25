@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Sessões</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Sistema de Cinema</h1>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cadastro-filmes.html">Cadastrar Filme</a></li>
+                <li><a href="cadastro-salas.html">Cadastrar Sala</a></li>
+                <li><a href="cadastro-sessoes.html">Cadastrar Sessão</a></li>
+                <li><a href="venda-ingressos.html">Vender Ingresso</a></li>
+                <li><a href="sessoes.html">Ver Sessões</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2>Cadastro de Sessões</h2>
+            <form id="form-sessao">
+                <div>
+                    <label for="select-filme">Filme:</label>
+                    <select id="select-filme" required>
+                        <option value="">Carregando filmes...</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="select-sala">Sala:</label>
+                    <select id="select-sala" required>
+                        <option value="">Carregando salas...</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="dataHora">Data e Hora:</label>
+                    <input type="datetime-local" id="dataHora" required>
+                </div>
+                <div>
+                    <label for="preco">Preço (R$):</label>
+                    <input type="number" id="preco" step="0.50" min="0" required>
+                </div>
+                <div>
+                    <label for="idioma">Idioma:</label>
+                    <select id="idioma" required>
+                        <option value="Dublado">Dublado</option>
+                        <option value="Legendado">Legendado</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="formato">Formato:</label>
+                    <select id="formato" required>
+                        <option value="2D">2D</option>
+                        <option value="3D">3D</option>
+                    </select>
+                </div>
+                <button type="submit">Salvar Sessão</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

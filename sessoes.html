@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sessões Disponíveis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Sistema de Cinema</h1>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cadastro-filmes.html">Cadastrar Filme</a></li>
+                <li><a href="cadastro-salas.html">Cadastrar Sala</a></li>
+                <li><a href="cadastro-sessoes.html">Cadastrar Sessão</a></li>
+                <li><a href="venda-ingressos.html">Vender Ingresso</a></li>
+                <li><a href="sessoes.html">Ver Sessões</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2>Sessões Disponíveis</h2>
+            <table id="tabela-sessoes">
+                <thead>
+                    <tr>
+                        <th>Filme</th>
+                        <th>Sala</th>
+                        <th>Data e Hora</th>
+                        <th>Preço</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-sessoes">
+                    <tr>
+                        <td colspan="5">Carregando sessões...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
